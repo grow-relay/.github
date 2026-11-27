@@ -1,12 +1,11 @@
-## Hi there 👋
+# GROW Relay
 
-<!--
+We’re a team of young students at the Karlsruhe Institute of Technology (KIT), building **GROW Relay**.
 
-**Here are some ideas to get you started:**
+Our goal is to create a shared workspace where people and AI coding agents can plan software projects, work on tasks, and bring their contributions together.
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+## Meet the Team
+
+- [Name](https://github.com/USERNAME)
+- [Name](https://github.com/USERNAME)
+- [Name](https://github.com/USERNAME)
