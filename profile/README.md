@@ -1,4 +1,4 @@
-# GROW Relay
+# Hey there 👋
 
 We’re a team of young students at the Karlsruhe Institute of Technology (KIT), building **GROW Relay**.
 
@@ -6,6 +6,8 @@ Our goal is to create a shared workspace where people and AI coding agents can p
 
 ## Meet the Team
 
-- [Name](https://github.com/USERNAME)
-- [Name](https://github.com/USERNAME)
-- [Name](https://github.com/USERNAME)
+- [Kazikan](https://github.com/kazikann)
+- [Eren](https://github.com/Ykpern)
+- [Kasha](https://github.com/Kasha228)
+- [Lorenzo](https://github.com/lorenzopelanda)
+- [Luka](https://github.com/Luka2705)
